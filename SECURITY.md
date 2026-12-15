@@ -43,7 +43,7 @@ Out of scope:
 
 ## Safe harbor
 
-If you act in good faith, follow this policy, avoid privacy violations and service disruption, use only accounts you own, and give us reasonable time to fix the issue before disclosing it, we will not pursue legal action against you for your research.
+If you act in good faith, follow this policy, avoid privacy violations and service disruption, use only accounts you own, and give us reasonable time to fix the issue before disclosing it, Sabien Brown (doing business as Mythos), the owner of Mythos, will not pursue legal action against you for your research.
 
 **Never** access, change or delete other users' data, and **never** move real money. Stop and report as soon as you confirm a problem.
 

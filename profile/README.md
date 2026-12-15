@@ -36,3 +36,5 @@ npx create-mythos-app my-app
 - **Contributing:** read the [contribution guide](https://github.com/Mythos-HQ/.github/blob/main/CONTRIBUTING.md).
 
 The Mythos app itself is closed source. This organization publishes our developer tools, documentation and open-source components.
+
+<sub>© 2026 Sabien Brown, doing business as Mythos. Mythos, its app, source code, designs, the names "Mythos" and "Mythos Sleuth", the Mythos emblem and mythossleuth.com are the property of Sabien Brown. Open-source repositories here are licensed as stated in each repository.</sub>

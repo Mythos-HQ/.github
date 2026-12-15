@@ -32,7 +32,7 @@ Thanks for wanting to help! This guide covers the public repositories in this or
 
 ## Licence
 
-By contributing, you agree that your contribution is licensed under the repository's licence (MIT unless the repository says otherwise).
+By contributing, you agree that your contribution is licensed under the repository's licence (MIT unless the repository says otherwise). Mythos and these repositories are owned by Sabien Brown, doing business as Mythos; you keep the copyright in your own contribution. The "Mythos" name and emblem are trademarks of Sabien Brown and are not licensed for use in your own projects without permission.
 
 ## Code of conduct
 
